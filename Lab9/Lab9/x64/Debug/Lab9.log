@@ -1,0 +1,10 @@
+﻿  ChessGame.cpp
+  ChessPiece.cpp
+  Chessboard.cpp
+  Gameboard.cpp
+  Lab9.cpp
+  Point.cpp
+  TestSuite.cpp
+  Generating Code...
+  LINK : C:\Users\Cole\OneDrive - Camosun College\F24_ics214-programming-c++\Lab9\x64\Debug\Lab9.exe not found or not built by the last incremental link; performing full link
+  Lab9.vcxproj -> C:\Users\Cole\OneDrive - Camosun College\F24_ics214-programming-c++\Lab9\x64\Debug\Lab9.exe

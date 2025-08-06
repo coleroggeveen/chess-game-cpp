@@ -1,0 +1,262 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Cole\\Documents\\chess-game-cpp\\Lab9\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BEDAB551-8801-4632-B10B-A7738D4AD9F6}|Lab9\\Lab9.vcxproj|C:\\Users\\Cole\\Documents\\chess-game-cpp\\Lab9\\Lab9\\GameboardItem.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BEDAB551-8801-4632-B10B-A7738D4AD9F6}|Lab9\\Lab9.vcxproj|solutionrelative:Lab9\\GameboardItem.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEDAB551-8801-4632-B10B-A7738D4AD9F6}|Lab9\\Lab9.vcxproj|C:\\Users\\Cole\\Documents\\chess-game-cpp\\Lab9\\Lab9\\ConcreteChessPieces.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BEDAB551-8801-4632-B10B-A7738D4AD9F6}|Lab9\\Lab9.vcxproj|solutionrelative:Lab9\\ConcreteChessPieces.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEDAB551-8801-4632-B10B-A7738D4AD9F6}|Lab9\\Lab9.vcxproj|C:\\Users\\Cole\\Documents\\chess-game-cpp\\Lab9\\Lab9\\ChessPiece.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BEDAB551-8801-4632-B10B-A7738D4AD9F6}|Lab9\\Lab9.vcxproj|solutionrelative:Lab9\\ChessPiece.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEDAB551-8801-4632-B10B-A7738D4AD9F6}|Lab9\\Lab9.vcxproj|C:\\Users\\Cole\\Documents\\chess-game-cpp\\Lab9\\Lab9\\Chessboard.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BEDAB551-8801-4632-B10B-A7738D4AD9F6}|Lab9\\Lab9.vcxproj|solutionrelative:Lab9\\Chessboard.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEDAB551-8801-4632-B10B-A7738D4AD9F6}|Lab9\\Lab9.vcxproj|C:\\Users\\Cole\\Documents\\chess-game-cpp\\Lab9\\Lab9\\Point.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BEDAB551-8801-4632-B10B-A7738D4AD9F6}|Lab9\\Lab9.vcxproj|solutionrelative:Lab9\\Point.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEDAB551-8801-4632-B10B-A7738D4AD9F6}|Lab9\\Lab9.vcxproj|C:\\Users\\Cole\\Documents\\chess-game-cpp\\Lab9\\Lab9\\Blocker.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BEDAB551-8801-4632-B10B-A7738D4AD9F6}|Lab9\\Lab9.vcxproj|solutionrelative:Lab9\\Blocker.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEDAB551-8801-4632-B10B-A7738D4AD9F6}|Lab9\\Lab9.vcxproj|C:\\Users\\Cole\\Documents\\chess-game-cpp\\Lab9\\Lab9\\ChessPiece.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BEDAB551-8801-4632-B10B-A7738D4AD9F6}|Lab9\\Lab9.vcxproj|solutionrelative:Lab9\\ChessPiece.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEDAB551-8801-4632-B10B-A7738D4AD9F6}|Lab9\\Lab9.vcxproj|C:\\Users\\Cole\\Documents\\chess-game-cpp\\Lab9\\Lab9\\ChessGame.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BEDAB551-8801-4632-B10B-A7738D4AD9F6}|Lab9\\Lab9.vcxproj|solutionrelative:Lab9\\ChessGame.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEDAB551-8801-4632-B10B-A7738D4AD9F6}|Lab9\\Lab9.vcxproj|C:\\Users\\Cole\\Documents\\chess-game-cpp\\Lab9\\Lab9\\ISerializable.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BEDAB551-8801-4632-B10B-A7738D4AD9F6}|Lab9\\Lab9.vcxproj|solutionrelative:Lab9\\ISerializable.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEDAB551-8801-4632-B10B-A7738D4AD9F6}|Lab9\\Lab9.vcxproj|C:\\Users\\Cole\\Documents\\chess-game-cpp\\Lab9\\Lab9\\Lab9.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BEDAB551-8801-4632-B10B-A7738D4AD9F6}|Lab9\\Lab9.vcxproj|solutionrelative:Lab9\\Lab9.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEDAB551-8801-4632-B10B-A7738D4AD9F6}|Lab9\\Lab9.vcxproj|C:\\Users\\Cole\\Documents\\chess-game-cpp\\Lab9\\Lab9\\Gameboard.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BEDAB551-8801-4632-B10B-A7738D4AD9F6}|Lab9\\Lab9.vcxproj|solutionrelative:Lab9\\Gameboard.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEDAB551-8801-4632-B10B-A7738D4AD9F6}|Lab9\\Lab9.vcxproj|C:\\Users\\Cole\\Documents\\chess-game-cpp\\Lab9\\Lab9\\ChessGame.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BEDAB551-8801-4632-B10B-A7738D4AD9F6}|Lab9\\Lab9.vcxproj|solutionrelative:Lab9\\ChessGame.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEDAB551-8801-4632-B10B-A7738D4AD9F6}|Lab9\\Lab9.vcxproj|C:\\Users\\Cole\\Documents\\chess-game-cpp\\Lab9\\Lab9\\Chessboard.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BEDAB551-8801-4632-B10B-A7738D4AD9F6}|Lab9\\Lab9.vcxproj|solutionrelative:Lab9\\Chessboard.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEDAB551-8801-4632-B10B-A7738D4AD9F6}|Lab9\\Lab9.vcxproj|C:\\Users\\Cole\\Documents\\chess-game-cpp\\Lab9\\Lab9\\Gameboard.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BEDAB551-8801-4632-B10B-A7738D4AD9F6}|Lab9\\Lab9.vcxproj|solutionrelative:Lab9\\Gameboard.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEDAB551-8801-4632-B10B-A7738D4AD9F6}|Lab9\\Lab9.vcxproj|C:\\Users\\Cole\\Documents\\chess-game-cpp\\Lab9\\Lab9\\TestSuite.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BEDAB551-8801-4632-B10B-A7738D4AD9F6}|Lab9\\Lab9.vcxproj|solutionrelative:Lab9\\TestSuite.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ConcreteChessPieces.h",
+              "DocumentMoniker": "C:\\Users\\Cole\\Documents\\chess-game-cpp\\Lab9\\Lab9\\ConcreteChessPieces.h",
+              "RelativeDocumentMoniker": "Lab9\\ConcreteChessPieces.h",
+              "ToolTip": "C:\\Users\\Cole\\Documents\\chess-game-cpp\\Lab9\\Lab9\\ConcreteChessPieces.h",
+              "RelativeToolTip": "Lab9\\ConcreteChessPieces.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2024-11-22T00:18:04.23Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ChessGame.cpp",
+              "DocumentMoniker": "C:\\Users\\Cole\\Documents\\chess-game-cpp\\Lab9\\Lab9\\ChessGame.cpp",
+              "RelativeDocumentMoniker": "Lab9\\ChessGame.cpp",
+              "ToolTip": "C:\\Users\\Cole\\Documents\\chess-game-cpp\\Lab9\\Lab9\\ChessGame.cpp",
+              "RelativeToolTip": "Lab9\\ChessGame.cpp",
+              "ViewState": "AgIAAHgAAAAAAAAAAAAAAMIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-11-25T05:06:24.95Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ChessGame.h",
+              "DocumentMoniker": "C:\\Users\\Cole\\Documents\\chess-game-cpp\\Lab9\\Lab9\\ChessGame.h",
+              "RelativeDocumentMoniker": "Lab9\\ChessGame.h",
+              "ToolTip": "C:\\Users\\Cole\\Documents\\chess-game-cpp\\Lab9\\Lab9\\ChessGame.h",
+              "RelativeToolTip": "Lab9\\ChessGame.h",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAAwAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2024-11-25T05:06:05.169Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Chessboard.h",
+              "DocumentMoniker": "C:\\Users\\Cole\\Documents\\chess-game-cpp\\Lab9\\Lab9\\Chessboard.h",
+              "RelativeDocumentMoniker": "Lab9\\Chessboard.h",
+              "ToolTip": "C:\\Users\\Cole\\Documents\\chess-game-cpp\\Lab9\\Lab9\\Chessboard.h",
+              "RelativeToolTip": "Lab9\\Chessboard.h",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAADwAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2024-11-25T04:58:48.771Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ChessPiece.cpp",
+              "DocumentMoniker": "C:\\Users\\Cole\\Documents\\chess-game-cpp\\Lab9\\Lab9\\ChessPiece.cpp",
+              "RelativeDocumentMoniker": "Lab9\\ChessPiece.cpp",
+              "ToolTip": "C:\\Users\\Cole\\Documents\\chess-game-cpp\\Lab9\\Lab9\\ChessPiece.cpp",
+              "RelativeToolTip": "Lab9\\ChessPiece.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-11-21T23:19:21.587Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Gameboard.cpp",
+              "DocumentMoniker": "C:\\Users\\Cole\\Documents\\chess-game-cpp\\Lab9\\Lab9\\Gameboard.cpp",
+              "RelativeDocumentMoniker": "Lab9\\Gameboard.cpp",
+              "ToolTip": "C:\\Users\\Cole\\Documents\\chess-game-cpp\\Lab9\\Lab9\\Gameboard.cpp",
+              "RelativeToolTip": "Lab9\\Gameboard.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC8AAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-11-21T22:09:20.717Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Lab9.cpp",
+              "DocumentMoniker": "C:\\Users\\Cole\\Documents\\chess-game-cpp\\Lab9\\Lab9\\Lab9.cpp",
+              "RelativeDocumentMoniker": "Lab9\\Lab9.cpp",
+              "ToolTip": "C:\\Users\\Cole\\Documents\\chess-game-cpp\\Lab9\\Lab9\\Lab9.cpp",
+              "RelativeToolTip": "Lab9\\Lab9.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-11-21T21:20:04.429Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Blocker.h",
+              "DocumentMoniker": "C:\\Users\\Cole\\Documents\\chess-game-cpp\\Lab9\\Lab9\\Blocker.h",
+              "RelativeDocumentMoniker": "Lab9\\Blocker.h",
+              "ToolTip": "C:\\Users\\Cole\\Documents\\chess-game-cpp\\Lab9\\Lab9\\Blocker.h",
+              "RelativeToolTip": "Lab9\\Blocker.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2024-11-25T20:57:21.722Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Point.h",
+              "DocumentMoniker": "C:\\Users\\Cole\\Documents\\chess-game-cpp\\Lab9\\Lab9\\Point.h",
+              "RelativeDocumentMoniker": "Lab9\\Point.h",
+              "ToolTip": "C:\\Users\\Cole\\Documents\\chess-game-cpp\\Lab9\\Lab9\\Point.h",
+              "RelativeToolTip": "Lab9\\Point.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2024-11-25T21:01:45.646Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GameboardItem.h",
+              "DocumentMoniker": "C:\\Users\\Cole\\Documents\\chess-game-cpp\\Lab9\\Lab9\\GameboardItem.h",
+              "RelativeDocumentMoniker": "Lab9\\GameboardItem.h",
+              "ToolTip": "C:\\Users\\Cole\\Documents\\chess-game-cpp\\Lab9\\Lab9\\GameboardItem.h",
+              "RelativeToolTip": "Lab9\\GameboardItem.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2024-11-21T22:17:56.983Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Chessboard.cpp",
+              "DocumentMoniker": "C:\\Users\\Cole\\Documents\\chess-game-cpp\\Lab9\\Lab9\\Chessboard.cpp",
+              "RelativeDocumentMoniker": "Lab9\\Chessboard.cpp",
+              "ToolTip": "C:\\Users\\Cole\\Documents\\chess-game-cpp\\Lab9\\Lab9\\Chessboard.cpp",
+              "RelativeToolTip": "Lab9\\Chessboard.cpp",
+              "ViewState": "AgIAAF0AAAAAAAAAAAAAAAcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-11-25T04:58:46.132Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ChessPiece.h",
+              "DocumentMoniker": "C:\\Users\\Cole\\Documents\\chess-game-cpp\\Lab9\\Lab9\\ChessPiece.h",
+              "RelativeDocumentMoniker": "Lab9\\ChessPiece.h",
+              "ToolTip": "C:\\Users\\Cole\\Documents\\chess-game-cpp\\Lab9\\Lab9\\ChessPiece.h",
+              "RelativeToolTip": "Lab9\\ChessPiece.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAABXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2024-11-21T23:18:57.221Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ISerializable.h",
+              "DocumentMoniker": "C:\\Users\\Cole\\Documents\\chess-game-cpp\\Lab9\\Lab9\\ISerializable.h",
+              "RelativeDocumentMoniker": "Lab9\\ISerializable.h",
+              "ToolTip": "C:\\Users\\Cole\\Documents\\chess-game-cpp\\Lab9\\Lab9\\ISerializable.h",
+              "RelativeToolTip": "Lab9\\ISerializable.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2024-11-25T06:54:23.013Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Gameboard.h",
+              "DocumentMoniker": "C:\\Users\\Cole\\Documents\\chess-game-cpp\\Lab9\\Lab9\\Gameboard.h",
+              "RelativeDocumentMoniker": "Lab9\\Gameboard.h",
+              "ToolTip": "C:\\Users\\Cole\\Documents\\chess-game-cpp\\Lab9\\Lab9\\Gameboard.h",
+              "RelativeToolTip": "Lab9\\Gameboard.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2024-11-25T21:00:49.92Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "TestSuite.cpp",
+              "DocumentMoniker": "C:\\Users\\Cole\\Documents\\chess-game-cpp\\Lab9\\Lab9\\TestSuite.cpp",
+              "RelativeDocumentMoniker": "Lab9\\TestSuite.cpp",
+              "ToolTip": "C:\\Users\\Cole\\Documents\\chess-game-cpp\\Lab9\\Lab9\\TestSuite.cpp",
+              "RelativeToolTip": "Lab9\\TestSuite.cpp",
+              "ViewState": "AgIAALYBAAAAAAAAAAAawMYBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-11-25T05:24:38.885Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

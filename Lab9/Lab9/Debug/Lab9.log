@@ -1,0 +1,8 @@
+﻿  ChessPiece.cpp
+C:\Users\Cole\OneDrive - Camosun College\F24_ics214-programming-c++\Lab9\Lab9\ChessPiece.cpp(40,20): warning C4018: '<': signed/unsigned mismatch
+  Gameboard.cpp
+  Lab9.cpp
+  Point.cpp
+  TestSuite.cpp
+  Generating Code...
+  Lab9.vcxproj -> C:\Users\Cole\OneDrive - Camosun College\F24_ics214-programming-c++\Lab9\Debug\Lab9.exe
